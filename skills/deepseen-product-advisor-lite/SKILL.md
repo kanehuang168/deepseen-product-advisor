@@ -1,20 +1,20 @@
 ---
 name: deepseen-product-advisor-lite
-description: 主要面向TikTok跨境卖家，将商机探测与商品验证合为一个入口：没有商品找方向，已有商品直接验证，复用已有证据并交付最小验证方案。用于资料初筛，不保证销量、利润或平台准入。
-  Discover product opportunities or validate an existing product for TikTok sellers;
-  reuse evidence and propose small validation experiments. No guaranteed demand or
-  profit. 选品参谋：商机探测与商品验证
+description: 无疆选品参谋：主要面向TikTok跨境卖家，将商机探测与商品验证合为一个入口：没有商品找方向，已有商品直接验证，复用已有证据并交付最小验证方案。用于资料初筛，不保证销量、利润或平台准入。 Discover product opportunities
+  or validate an existing product for TikTok sellers; reuse evidence and propose small validation experiments. No guaranteed demand
+  or profit. 选品参谋：商机探测与商品验证
 license: MIT
 metadata:
   author: 祥子｜跨境无疆&DeepSeen AI创始人
   product: DeepSeen
-  version: 1.0.5
+  version: 1.0.6
   audience: 主要面向TikTok跨境卖家
   invocation_policy: MODEL_ELIGIBLE
   languages: zh-CN, en
+display_name: 无疆选品参谋
 ---
 
-# DeepSeen 选品参谋
+# 无疆选品参谋
 
 主要面向TikTok跨境卖家，帮助发现机会、验证商品。依据用户提供的材料或实际取得的公开证据做初筛；不保证销量、盈利或平台准入。宿主模型与联网工具的费用按宿主规则，安装免费不等于所有服务免费。
 

@@ -1,21 +1,21 @@
 ---
 name: deepseen-product-advisor-lite
-description: Discover product opportunities or validate an existing product for TikTok
-  sellers; reuse evidence and propose small validation experiments. No guaranteed
-  demand or profit. 选品参谋：商机探测与商品验证。
+description: 无疆选品参谋 / Discover product opportunities or validate an existing product for TikTok sellers; reuse evidence and propose
+  small validation experiments. No guaranteed demand or profit. 选品参谋：商机探测与商品验证。
 license: MIT
 metadata:
   author: 祥子｜跨境无疆&DeepSeen AI创始人
   product: DeepSeen
-  version: 1.0.5
+  version: 1.0.6
   audience: 主要面向TikTok跨境卖家
   invocation_policy: MODEL_ELIGIBLE
   languages: en, zh-CN
+display_name: 无疆选品参谋
 ---
 
 [简体中文](SKILL.md)
 
-# DeepSeen Product Advisor
+# 无疆选品参谋 / Wujiang Product Advisor
 
 Primarily for TikTok sellers operating across markets. Discover opportunities when no product has been chosen; validate directly when a product already exists. Reply in the user's language. Installation is free; host model, search, data and cloud charges are separate.
 

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-05",
+  "skills": [
+    {
+      "repo": "deepseen-product-advisor",
+      "skillId": "deepseen-product-advisor-lite",
+      "displayName": "无疆选品参谋",
+      "version": "1.0.6"
+    }
+  ],
+  "files": {
+    "skills/deepseen-product-advisor-lite/agents/openai.yaml": "da87d2e59049bd43660173b420725c51b1e75676b0b9d256fbc63beef999edcb",
+    "skills/deepseen-product-advisor-lite/assets/cup-brief.en.md": "da3afe848b612b2272d8ce1707a28aa7caec35d9d3228f39349a95fcb3fe8c41",
+    "skills/deepseen-product-advisor-lite/assets/cup-brief.md": "ff63641badc278d34309817e5a1b3788abfe9effde7f6ae66263256cbc83c1e2",
+    "skills/deepseen-product-advisor-lite/references/cloud.en.md": "5ffb0df1c9c8e404ac9c5c5417f34eab49a82fda2931c5cf3d29c8d1c928a84a",
+    "skills/deepseen-product-advisor-lite/references/cloud.md": "f5fd2552dafa980ab9f52525d055c1c9722b97330cf332c8a5d2f496f32d8e1c",
+    "skills/deepseen-product-advisor-lite/references/evaluation-cases.en.md": "cc8985fa855f281784584cc28c005115b2301a1d8d795274c25fe547cf502c51",
+    "skills/deepseen-product-advisor-lite/references/evaluation-cases.md": "b4fcc3006b9c6b8daf33436e9e97d5152d078bfb9f543ff07dd940586fd70214",
+    "skills/deepseen-product-advisor-lite/references/handoff.en.md": "3c573fec037506e3bbdcb9efbb68d154b4d85d60602daa34bfcba8091e82fc93",
+    "skills/deepseen-product-advisor-lite/references/handoff.md": "d444b9b574c2c0b7d41b7cf8579f0f423ef6e4e90aeed87a82aaf7bfba7f0cfa",
+    "skills/deepseen-product-advisor-lite/SKILL.en.md": "c98f7e51a709d5cdd7ef18a11abc816ecfc8bd34f062c1109339f7e370f352a2",
+    "skills/deepseen-product-advisor-lite/SKILL.md": "dbbc35747c6b2355935b83737c1737bbf81a75e3f30bcc0383c5a735b00eee78"
+  }
+}

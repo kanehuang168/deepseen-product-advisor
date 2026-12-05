@@ -1,4 +1,9 @@
-# DeepSeen Product Advisor
+# 无疆选品参谋 / Wujiang Product Advisor
+
+Wujiang Skills by DeepSeen. Chinese name: **无疆选品参谋**. Previous title: DeepSeen Product Advisor. Repository names and skill IDs remain compatible.
+
+[Wujiang Skills catalog](https://github.com/kanehuang168/deepseen-commerce-skills)
+
 
 English | [简体中文](README.md)
 
